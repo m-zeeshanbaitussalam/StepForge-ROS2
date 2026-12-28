@@ -1,0 +1,5 @@
+-r requirements.txt
+pytest>=8
+httpx>=0.27
+yourdfpy==0.0.60
+pycollada>=0.8

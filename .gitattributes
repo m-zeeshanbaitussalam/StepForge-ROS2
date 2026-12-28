@@ -1,0 +1,9 @@
+* text=auto eol=lf
+*.bat text eol=crlf
+*.step -text linguist-generated
+*.png binary
+*.gif binary
+*.pdf binary
+*.woff binary
+*.woff2 binary
+frontend/dist/** -text linguist-generated

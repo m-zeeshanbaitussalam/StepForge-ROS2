@@ -1,0 +1,12 @@
+# Your robots: never publish these by accident
+data/
+*.sldasm
+*.sldprt
+
+.venv/
+node_modules/
+__pycache__/
+.pytest_cache/
+versions/
+*.egg-info/
+*.log
